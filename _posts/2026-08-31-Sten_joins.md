@@ -1,5 +1,5 @@
 ---
-title: Sten Svantesson starts in the group.
+title: Sten Svantesson starts in the group
 tags:
   - group
   - members

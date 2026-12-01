@@ -1,5 +1,5 @@
 ---
-title: Ivar leaves the group.
+title: Ivar leaves the group
 tags:
   - group
   - members

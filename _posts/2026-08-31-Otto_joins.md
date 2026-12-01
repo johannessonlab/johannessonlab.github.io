@@ -1,5 +1,5 @@
 ---
-title: Otto Orrvik starts in the group.
+title: Otto Orrvik starts in the group
 tags:
   - group
   - members
