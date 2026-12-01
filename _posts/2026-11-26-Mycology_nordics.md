@@ -1,7 +1,7 @@
 ---
 title: We went to Mycology Nordics in Oslo
 tags:
-  - group
+  - MycologyNordics
   - conference
 author: Hanna Johannesson
 member: hanna-johannesson
